@@ -1,0 +1,9 @@
+{
+  "people": [
+    { "id": 1, "name": "John", "years": "1940–2000" },
+    { "id": 2, "name": "Mary", "years": "1945–2010" },
+    { "id": 3, "name": "Paul", "parent": 1, "years": "1970–Present" },
+    { "id": 4, "name": "Anna", "parent": 1, "years": "1975–Present" },
+    { "id": 5, "name": "James", "parent": 3, "years": "2000–Present" }
+  ]
+}
